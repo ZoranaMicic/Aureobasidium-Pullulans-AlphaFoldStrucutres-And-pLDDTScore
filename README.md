@@ -18,7 +18,7 @@ The reference proteome for *Aureobasidium pullulans* (Proteome ID: UP001341245) 
 
 The dataset was accessed via:
 
-https://www.uniprot.org/proteomes
+https://ftp.uniprot.org/pub/databases/uniprot/current_release/knowledgebase/reference_proteomes/README
 
 From this page, the FTP location was identified:
 
