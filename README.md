@@ -1,0 +1,1 @@
+# Aureobasidium-Pullulans-AlphaFoldStrucutres-And-pLDDTScore
